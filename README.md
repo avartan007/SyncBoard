@@ -1,4 +1,4 @@
-# 🤝 CollabFlow
+# SyncBoard
 
 > A modern real-time collaboration platform built with React and Vite for seamless team collaboration and live synchronization.
 
@@ -34,7 +34,7 @@
 ## 📂 Project Structure
 
 ```text
-CollabFlow/
+SyncBoard/
 ├── src/
 ├── public/
 ├── package.json
@@ -49,9 +49,9 @@ CollabFlow/
 Clone the repository
 
 ```bash
-git clone https://github.com/avartan007/CollabFlow.git
+git clone https://github.com/avartan007/SyncBoard.git
 
-cd CollabFlow
+cd SyncBoard
 ```
 
 Install dependencies
